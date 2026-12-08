@@ -445,7 +445,7 @@ Render tasks + Scalekit GitHub connector + LLM
 
 ## Resources
 
-- [Scalekit AgentKit docs](https://docs.scalekit.com/agent-auth)
+- [Scalekit AgentKit docs](https://docs.scalekit.com/agentkit/quickstart/)
 - [User verification for connected accounts](https://docs.scalekit.com/agentkit/user-verification/)
 - [Render web services docs](https://docs.render.com/web-services)
 - [OpenAI model docs](https://platform.openai.com/docs/models)
